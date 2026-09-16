@@ -1,146 +1,107 @@
-# 👋 Hi, I'm Yogesh Yadav
-
-<h3 align="center">
-  🚀 A Passionate Web Developer from India 🇮🇳
-</h3>
+<h1 align="center">
+  Hi 👋, I'm Yogesh Yadav
+</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Web+Developer;JavaScript+Learner;CSE+Student;Future+Full+Stack+Developer;Always+Learning+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=60&lines=A+passionate+Web+Developer+from+India+%F0%9F%87%AE%F0%9F%87%B3;Learning+JavaScript+%26+AI+every+day;Open+to+collaborate+on+AI+projects+%F0%9F%A4%96" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00f2fe&height=180&section=header&text=Yogesh%20Yadav&fontSize=45&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://komarev.com/ghpvc/?username=tech-yug&style=for-the-badge&color=blueviolet" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/tech-yug?style=for-the-badge&color=orange&label=Followers" alt="Followers" />
+  <img src="https://img.shields.io/badge/Status-Actively%20Learning-brightgreen?style=for-the-badge" alt="Status" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake animation" width="100%"/>
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+## 🚀 About Me
 
-- 🎓 BTech CSE Student
-- 💻 Currently learning **Web Development**
-- 🌱 Learning **HTML, CSS, JavaScript & DSA**
-- 🚀 Building real-world projects
-- 🔥 Interested in **Full Stack Development**
-- 🤝 Open to collaboration on interesting projects
-- 📚 Always learning something new
+<img align="right" width="250" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="coding gif" />
 
-> 💡 **"Small steps every day lead to big results."**
+- 🔭 I'm currently working on **Web Development**
+- 🌱 I'm currently learning **JavaScript & AI**
+- 🤝 I'm looking to collaborate on **AI projects**
+- 🆘 I'm looking for help with **Cyber-HUB**
+- 💬 Ask me about **C++, Web Development, AI**
+- 📫 Reach me at **yugydv1212@gmail.com**
+- ⚡ Fun fact: I love building cool projects!
+
+<br clear="right"/>
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="center">
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:yourmail@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/tech-yug">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+<p align="left">
+  <a href="https://linkedin.com/in/your-linkedin-handle" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:yugydv1212@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://github.com/tech-yug" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </p>
 
 ---
 
-# 🛠️ Languages & Tools
+## 🛠️ Languages and Tools
 
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,python,git,github,vscode" />
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,css,html,linux,python,js,git,github,vscode&theme=dark" alt="Skills" />
 </p>
 
 ---
 
-# 📊 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=tech-yug&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tech-yug&layout=compact&theme=radical&hide_border=true"/>
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=tech-yug&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=tech-yug&theme=tokyonight&hide_border=true&border_radius=15"/>
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=tech-yug&theme=radical&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
 
-# 💻 Most Used Languages
+## 🏆 GitHub Trophies
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tech-yug&layout=compact&theme=tokyonight&hide_border=true&border_radius=15"/>
-
+  <img src="https://github-profile-trophy.vercel.app/?username=tech-yug&theme=radical&no-frame=true&margin-w=15&row=1" alt="trophies"/>
 </p>
 
 ---
 
-# 🏆 GitHub Trophies
+## 📌 Popular Repositories
 
-<p align="center">
+<p align="left">
+  <a href="https://github.com/tech-yug/tech-yug">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=tech-yug&repo=tech-yug&theme=radical&hide_border=true" />
+  </a>
+  <a href="https://github.com/tech-yug/COSMOQUEST">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=tech-yug&repo=COSMOQUEST&theme=radical&hide_border=true" />
+  </a>
+</p>
 
-<img src="https://github-profile-trophy.vercel.app/?username=tech-yug&theme=algolia&no-frame=true&margin-w=10&row=1"/>
-
+<p align="left">
+  <a href="https://github.com/tech-yug/lost_and_found">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=tech-yug&repo=lost_and_found&theme=radical&hide_border=true" />
+  </a>
 </p>
 
 ---
 
-# 📈 Contribution Graph
-
 <p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tech-yug&theme=tokyo-night&hide_border=true&area=true"/>
-
-</p>
-
----
-
-# 🚀 Featured Projects
-
-| Project | Description | Technology |
-|---|---|---|
-| 🌐 My Portfolio | Personal Portfolio Website | HTML/CSS/JS |
-| 📚 DSA Notes | DSA learning & practice | C++ |
-| ☕ Java Projects | Java practice projects | Java |
-| 🤖 AI Interview Prep | AI-based interview preparation | AI/Web |
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/tech-yug/tech-yug/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
-
----
-
-# 💭 Developer Quote
-
-<p align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
-
-</p>
-
----
-
-<h3 align="center">
-
-⭐ Thanks for visiting my profile! ⭐
-
-</h3>
-
-<p align="center">
-  <b>Keep Coding • Keep Learning • Keep Growing 🚀</b>
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,50:2575fc,100:6a11cb&height=100&section=footer"/>
+  <i>⭐️ From <a href="https://github.com/tech-yug">tech-yug</a> — Thanks for visiting my profile!</i>
 </p>
