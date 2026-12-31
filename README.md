@@ -27,7 +27,7 @@
 - 🤝 I'm looking to collaborate on **AI projects**
 - 🆘 I'm looking for help with **Cyber-HUB**
 - 💬 Ask me about **C++, Web Development, AI**
-- 📫 Reach me at **yugydv1212@gmail.com**
+- 📫 Reach me at **yydv1212@gmail.com**
 - ⚡ Fun fact: I love building cool projects!
 
 <br clear="right"/>
